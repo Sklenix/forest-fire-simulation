@@ -1,0 +1,10 @@
+=== Statistiky ===
+Zkoumaná plocha je 900km2
+Následující údaje jsou ve formátu [Čas] [Procentální zastoupenost požáru vzhledem k území] [km ctverecni]
+0.hodin/a | 0% | 0km2
+1.hodin/a | 0.333% | 3km2
+2.hodin/a | 1% | 9km2
+3.hodin/a | 1.67% | 15km2
+4.hodin/a | 3% | 27km2
+5.hodin/a | 4.67% | 42km2
+6.hodin/a | 6.78% | 61km2
